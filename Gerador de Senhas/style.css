@@ -1,0 +1,46 @@
+body {
+    background: #121212;
+    color: white;
+    font-family: Arial;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    padding-top: 40px;
+}
+
+.container {
+    width: 350px;
+}
+
+.box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+#password {
+    flex: 1;
+    padding: 10px;
+    font-size: 18px;
+}
+
+button {
+    padding: 10px;
+    cursor: pointer;
+}
+
+.options {
+    margin: 15px 0;
+    display: flex;
+    flex-direction: column;
+}
+
+.generate {
+    width: 100%;
+    background: #00C4FF;
+    border: none;
+    padding: 12px;
+    font-size: 18px;
+    margin-top: 10px;
+    cursor: pointer;
+}
